@@ -25,3 +25,7 @@
 
 ![image](https://github.com/ReinerLau/github-features-demo/assets/103234074/282f48a1-b742-416e-86f0-c6adcb5dff5a)
 
+# 规范
+
+1. 开头加上 v 前缀（v1.0.0, v2.3.4）
+2. 预发布版本加上后缀（v0.2.0-alpha, v5.9-beta.3）
