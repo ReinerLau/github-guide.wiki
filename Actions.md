@@ -19,8 +19,11 @@ name: "test"
 on: "push"
 jobs:
   test_job:
+    name: "test job"
     runs-on: "ubuntu-latest"
     steps:
+      - name: Checkout
+        uses: actions/[checkout@master](mailto:checkout@master)
       - name: print
         run: |
           echo "hello world"
@@ -28,5 +31,13 @@ jobs:
 
 - name：可选，作为查看流程时的名字，省略则使用 yml 文件的名字
 - on：监听哪个事件被触发后执行流程，包括代码库事件、外部事件、定时触发
+- jobs：每个 job 有一个 id，也可以使用 name 修改显示的名字
 - runs-on：运行的环境
+- steps: 每个 step 用 - 分开，uses 使用别人写好的 action
+
+# 拓展
+
+这个[拓展](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-github-actions)可以支持在 vscode 中查看 workflow 的运行状况，而不用跑到网页上查看
+
+![image](https://github.com/ReinerLau/github-guide/assets/103234074/862bbab5-6f12-4d7a-a26c-9c935d1adb75)
 
